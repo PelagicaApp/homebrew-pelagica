@@ -1,6 +1,6 @@
 cask "pelagica" do
-  version "4.18.0"
-  sha256 "de49a4f78651784f5d969e4c311d808b37e5be11c9b891186e62786074d61cdb"
+  version "4.19.0"
+  sha256 "bb5c7dd9fd66166d70fabd6cb942e998bdc435c17595d670e02c174244b95f97"
 
   url "https://github.com/PelagicaApp/pelagica/releases/download/#{version}/pelagica-macos-arm64-#{version}.dmg"
   name "Pelagica"
